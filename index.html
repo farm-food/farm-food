@@ -61,11 +61,22 @@
 .checkout-step{width:28px;height:28px;display:grid;place-items:center;flex:0 0 28px;border-radius:50%;background:#dcefe1;color:#17663c;font-weight:800}
 .checkout-section .field{margin:9px 0}
 .checkout-section .field:last-child{margin-bottom:2px}
-.checkout-section input,.checkout-section select,.checkout-section textarea{border-color:#cbd9ce;border-radius:9px;background:#fff}
+.checkout-section .field>label{display:block;margin-bottom:6px;font-weight:700;color:#244b35}
+.checkout-section input,.checkout-section select,.checkout-section textarea{border-color:#cbd9ce;border-radius:9px;background:#fff;font-size:16px;line-height:1.4;padding:11px 12px;min-height:46px}
+.checkout-section textarea{min-height:76px;resize:vertical}
 .checkout-section input:focus,.checkout-section select:focus,.checkout-section textarea:focus{outline:2px solid rgba(36,116,71,.18);border-color:#247447}
-.checkout-submit{min-height:48px;border-radius:10px;background:linear-gradient(135deg,#247447,#17613a);font-size:1.04rem;box-shadow:0 3px 9px rgba(23,97,58,.16)}
+.checkout-section input::placeholder,.checkout-section textarea::placeholder{color:#87948b;opacity:1}
+.checkout-section .muted,.checkout-section small{line-height:1.55}
+.checkout-submit{min-height:52px;border-radius:10px;background:linear-gradient(135deg,#247447,#17613a);font-size:1.05rem;font-weight:800;box-shadow:0 3px 9px rgba(23,97,58,.16)}
 .checkout-submit:active{transform:translateY(1px)}
-@media(max-width:800px){.checkout-panel{padding:12px}.checkout-section{padding:11px;margin:10px 0}.checkout-summary{padding:11px}}
+@media(max-width:800px){
+  .checkout-panel{padding:12px}
+  .checkout-section{padding:11px;margin:10px 0}
+  .checkout-summary{padding:11px}
+  .checkout-section input,.checkout-section select{min-height:48px}
+  .checkout-section .field{margin:10px 0}
+  .checkout-section .field>label{font-size:.94rem}
+}
 
 
 /* Floating shopping cart */

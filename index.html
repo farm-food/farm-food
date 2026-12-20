@@ -83,6 +83,40 @@
 .cart-drawer-total #total{font-size:1.15rem;color:#17663c}
 .cart-continue{width:100%;min-height:46px}
 @media(max-width:800px){.cart-fab{right:10px;top:auto;bottom:18px;padding:12px;border-radius:50%;width:58px;height:58px;justify-content:center}.cart-fab-label{display:none}.cart-fab-icon{font-size:26px}.cart-qty-badge{top:-5px;right:-5px}.cart-drawer{padding:16px}}
+
+/* v0.30: stronger, darker, easier-to-read cart and checkout typography */
+.cart-drawer { color:#14291d; font-weight:600; }
+.cart-drawer h3,
+.cart-drawer .checkout-heading b,
+.cart-drawer .field label,
+.cart-drawer .cart-drawer-total,
+.cart-drawer .cart-qty-summary b {
+  color:#123b27;
+  font-weight:800;
+}
+.cart-drawer .checkout-heading small,
+.cart-drawer .field small,
+.cart-drawer .muted,
+.cart-drawer p {
+  color:#40584a;
+  font-weight:600;
+}
+.cart-drawer input,
+.cart-drawer select,
+.cart-drawer textarea {
+  color:#172a1e;
+  font-weight:600;
+}
+.cart-drawer input::placeholder,
+.cart-drawer textarea::placeholder {
+  color:#66766b;
+  opacity:1;
+  font-weight:500;
+}
+.cart-drawer .checkout-step {
+  font-weight:900;
+  color:#145b36;
+}
 </style></head><body>
 <header><div class="wrap top"><div class="brand">FARM <span>FOOD</span></div><div><button id="shopNav" class="alt active" onclick="show('shop')">ໜ້າຮ້ານ</button> <button id="adminNav" class="alt" onclick="show('admin')">ຈັດການຮ້ານ</button></div></div></header>
 <main class="wrap">

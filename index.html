@@ -31,6 +31,8 @@
 </div></section></main><footer class="wrap footer">FARM FOOD · Samakkhixay, Attapeu, Lao PDR</footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script>
 <script>
+// Keep the public storefront URL clean by removing campaign tracking parameters.
+(()=>{const u=new URL(window.location.href);let changed=false;for(const k of [...u.searchParams.keys()]){if(k.toLowerCase().startsWith('utm_')){u.searchParams.delete(k);changed=true;}}if(changed){const q=u.searchParams.toString();history.replaceState(null,'',u.pathname+(q?'?'+q:'')+u.hash);}})();
 const {createClient}=supabase; const sb=createClient(FF_CONFIG.SUPABASE_URL,FF_CONFIG.SUPABASE_ANON_KEY);
 let products=[],cart={},open=true,admin=false,deliverySchedule={},orderView='pending';
 const weekDays=['ວັນອາທິດ','ວັນຈັນ','ວັນອັງຄານ','ວັນພຸດ','ວັນພະຫັດ','ວັນສຸກ','ວັນເສົາ'];
